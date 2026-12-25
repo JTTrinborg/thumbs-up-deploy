@@ -1,4 +1,3 @@
-raise SystemExit("broken")
 """Tiny web page that shows which version is live. Standard library only."""
 import json
 import os
